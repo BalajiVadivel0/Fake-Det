@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+torch
+torchvision
+timm
+facenet-pytorch
+opencv-python-headless
+ffmpeg-python
+scipy
+numpy
+reportlab
